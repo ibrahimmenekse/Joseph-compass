@@ -1,13 +1,12 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QSZEEP5E0L"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-      // DİKKAT: Aşağıdaki 'G-XXXXXXXXXX' yerine Google Analytics'ten aldığın kodu yazmalısın
-      gtag('config', 'G-QSZEEP5E0L'); 
+      gtag('config', 'G-QSZEEP5E0L');
     </script>
 
     <meta charset="UTF-8">
@@ -21,6 +20,10 @@
         p { line-height: 1.8; font-size: 16px; color: #cbd5e1; text-align: justify; margin-bottom: 20px; }
         .divider { height: 1px; background: linear-gradient(90deg, transparent, #38bdf8, transparent); margin: 20px 0; }
         .footer-text { font-size: 13px; color: #64748b; font-style: italic; }
+        
+        /* Cihaz takibini tetikleyecek buton */
+        .action-btn { background: #38bdf8; color: #0f172a; border: none; padding: 12px 24px; border-radius: 12px; font-weight: bold; cursor: pointer; transition: 0.3s; margin-top: 10px; text-decoration: none; display: inline-block; }
+        .action-btn:hover { background: #0ea5e9; transform: scale(1.05); }
     </style>
 </head>
 <body>
@@ -36,8 +39,11 @@
 
         <p>
             Öncelikli hedefim, sürekli yeni planlar hazırlayıp bu planları kendime en uygun hale getirerek uygulamaya koymaktır. 
-            Bu topluluğa dahil olanların, umut dolu bir yola adım atmalarını sağlamak ve onlara rehberlik etmek en büyük motivasyonum.
         </p>
+
+        <button class="action-btn" onclick="gtag('event', 'click', {'event_category': 'vizyon_butonu', 'event_label': 'detay_gor'}); alert('Vizyonumuz yakında detaylandırılacaktır. Takipte kalın!');">
+            Vizyon Detaylarını Gör
+        </button>
 
         <div class="divider"></div>
         <p class="footer-text">Destek vermek için profili takipte kalabilirsiniz.</p>
